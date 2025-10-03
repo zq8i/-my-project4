@@ -1,0 +1,11 @@
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\bin\Debug\project messages input and output.exe.config
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\bin\Debug\project messages input and output.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\bin\Debug\project messages input and output.pdb
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\bin\Debug\project messages input and output.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project messages input and output.vbprojResolveAssemblyReference.cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project_messages_input_and_output.Form1.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project_messages_input_and_output.Resources.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project messages input and output.vbproj.GenerateResource.Cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project messages input and output.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project messages input and output.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\project messages input and output\project messages input and output\obj\Debug\project messages input and output.pdb
